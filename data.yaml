@@ -1,0 +1,11 @@
+#path: "C:/Users/rodrigo_oliveira/Documents/Projetos_Rodrigo/captcha-reader/dataset_captcha_v2"
+path: "C:/Users/rodrigo_oliveira/Documents/Projetos_Rodrigo/captcha-reader/dataset_captcha_v3"
+train: train/images
+val: val/images
+
+nc: 36  # 26 letras + 10 números
+names: [
+  'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 
+  'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z',
+  '0', '1', '2', '3', '4', '5', '6', '7', '8', '9'
+]
